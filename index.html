@@ -25,10 +25,10 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 header a{text-decoration:none;padding:10px 0}
 header>a{font-weight:700;font-size:20px}
 nav{display:flex;gap:clamp(18px,3vw,36px);font-size:16px;font-weight:500}
-#top{display:grid;grid-template-columns:1.25fr 1fr}
-.hi{padding-block:clamp(44px,7vw,96px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px}
+#top{padding-block:clamp(44px,6vw,80px)}
+.hi{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
 .hi p{max-width:33em}
-.photo{min-height:clamp(340px,44vw,560px);background:#aeb5ba;color:#15181b;display:grid;place-content:center;text-align:center;font-weight:600}
+.photo{width:128px;height:128px;border-radius:50%;display:block;box-shadow:0 0 0 2px #7d868d}
 #work{background:#fff;padding-block:clamp(52px,7vw,88px)}
 #work h2{margin-bottom:28px}
 article{display:grid;grid-template-columns:1fr 1.6fr;gap:8px 64px;padding:28px 0;border-top:1px solid #cfd4d8}
@@ -46,7 +46,7 @@ input{flex:3 1 200px;height:52px;padding:0 16px;font:inherit;color:#15181b;backg
 #contact{padding-block:clamp(52px,7vw,80px) 28px}
 .mail{display:inline-block;margin-top:10px;padding:8px 0;font-size:clamp(20px,2.4vw,26px);font-weight:600;text-underline-offset:5px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin-top:clamp(40px,5vw,64px);font-size:15px;color:#b9c0c5}
-@media(max-width:680px){#top,article,#letters .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){article,#letters .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -55,13 +55,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;ma
 <nav aria-label="Main"><a href="#work">What I run</a><a href="#letters">Letters</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
-<section id="top" class="dark">
-<div class="hi pad">
+<section id="top" class="dark pad">
+<div class="hi in">
+<img class="photo" src="ryan.jpg" width="128" height="128" alt="Ryan Baeza">
 <h1>Hi, I’m Ryan Baeza.</h1>
 <p class="soft">I’m a dad and a business owner. I run a few small companies, and now and then I write letters about life, faith and fatherhood.</p>
 <a class="btn" href="#work">See what I run</a>
 </div>
-<div class="photo">Your photo goes here</div>
 </section>
 
 <section id="work" class="pad"><div class="in">
